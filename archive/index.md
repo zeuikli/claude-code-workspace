@@ -1,7 +1,7 @@
 # Claude Blog Archive
 
-> 最後更新：2026-11-30 09:24 UTC
-> 共 216 篇文章，本次新增 0 篇
+> 最後更新：2026-12-01 16:58 UTC
+> 共 218 篇文章，本次新增 2 篇
 
 | 文章 | 連結 |
 |------|------|
@@ -71,10 +71,12 @@
 | Choosing a Claude model and effort level in Claude Code | Claude by Anthropic | [文章](articles/claude-model-and-effort-level-in-claude-code.md) / [原文](https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code) |
 | Claude models explained: choosing the best model for your use case | Claude by Anthropic | [文章](articles/claude-models-explained-choosing-the-best-model-for-your-use-case.md) / [原文](https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case) |
 | Claude Platform is now available on Google Cloud | [文章](articles/claude-models-on-google-cloud-anthropic-managed.md) / [原文](https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed) |
+| Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud | [文章](articles/claude-mythos-5-2-in-aws-govcloud.md) / [原文](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud) |
 | Claude now works with Google Docs, Sheets, and Slides | [文章](articles/claude-now-works-in-google-docs-sheets-and-slides.md) / [原文](https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides) |
 | Coding sessions are longer and use more context. Claude Opus 5.5 is built with that in mind. | Claude by Anthropic | [文章](articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context.md) / [原文](https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context) |
 | Audit Claude Platform activity with the Compliance API | [文章](articles/claude-platform-compliance-api.md) / [原文](https://claude.com/resources/articles/claude-platform-compliance-api) |
 | Introducing the Claude Platform on AWS | [文章](articles/claude-platform-on-aws.md) / [原文](https://claude.com/resources/articles/claude-platform-on-aws) |
+| Claude projects now in beta on Team and Enterprise plans | [文章](articles/claude-projects-beta-on-team-and-enterprise.md) / [原文](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise) |
 | Claude Security now scans continuously and tracks fixes | [文章](articles/claude-security-now-scans-continuously-and-tracks-fixes.md) / [原文](https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes) |
 | Claude Security is now in public beta | [文章](articles/claude-security-public-beta.md) / [原文](https://claude.com/resources/articles/claude-security-public-beta) |
 | The Claude Tag guide for startups | [文章](articles/claude-tag-guide-for-startups.md) / [原文](https://claude.com/resources/articles/claude-tag-guide-for-startups) |
