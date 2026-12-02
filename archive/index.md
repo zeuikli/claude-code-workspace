@@ -1,7 +1,7 @@
 # Claude Blog Archive
 
-> 最後更新：2026-12-01 16:58 UTC
-> 共 218 篇文章，本次新增 2 篇
+> 最後更新：2026-12-02 22:21 UTC
+> 共 221 篇文章，本次新增 3 篇
 
 | 文章 | 連結 |
 |------|------|
@@ -63,6 +63,7 @@
 | Claude for the legal industry | [文章](articles/claude-for-the-legal-industry.md) / [原文](https://claude.com/resources/articles/claude-for-the-legal-industry) |
 | Claude in Chrome is generally available | Claude by Anthropic | [文章](articles/claude-in-chrome-generally-available.md) / [原文](https://claude.com/resources/articles/claude-in-chrome-generally-available) |
 | Claude in Microsoft Foundry is now generally available | Claude by Anthropic | [文章](articles/claude-in-microsoft-foundry.md) / [原文](https://claude.com/resources/articles/claude-in-microsoft-foundry) |
+| Claude Managed Agents for Amazon Bedrock | [文章](articles/claude-managed-agents-for-amazon-bedrock.md) / [原文](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock) |
 | Built-in memory for Claude Managed Agents | [文章](articles/claude-managed-agents-memory.md) / [原文](https://claude.com/resources/articles/claude-managed-agents-memory) |
 | New in Claude Managed Agents: self-hosted sandboxes and MCP tunnels | [文章](articles/claude-managed-agents-updates.md) / [原文](https://claude.com/resources/articles/claude-managed-agents-updates) |
 | Claude Managed Agents: get to production 10x faster | [文章](articles/claude-managed-agents.md) / [原文](https://claude.com/resources/articles/claude-managed-agents) |
@@ -172,6 +173,7 @@
 | New agents and products on Claude Marketplace | [文章](articles/new-agents-and-products-claude-marketplace.md) / [原文](https://claude.com/resources/articles/new-agents-and-products-claude-marketplace) |
 | Deploying Claude across the enterprise with Claude Cowork | [文章](articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork.md) / [原文](https://claude.com/resources/articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork) |
 | New in Claude Managed Agents: dreaming, outcomes, and multiagent orchestration | [文章](articles/new-in-claude-managed-agents.md) / [原文](https://claude.com/resources/articles/new-in-claude-managed-agents) |
+| New ways to build with Claude on AWS | [文章](articles/new-ways-to-build-with-claude-on-aws.md) / [原文](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws) |
 | Connector Observability and In-App Directory Submission | [文章](articles/observability-for-developers-building-connectors.md) / [原文](https://claude.com/resources/articles/observability-for-developers-building-connectors) |
 | Onboarding Claude Code like a new developer: Lessons from 17 years of development | [文章](articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development.md) / [原文](https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development) |
 | Preparing your security program for AI-accelerated offense | [文章](articles/preparing-your-security-program-for-ai-accelerated-offense.md) / [原文](https://claude.com/resources/articles/preparing-your-security-program-for-ai-accelerated-offense) |
@@ -181,6 +183,7 @@
 | Reducing cost and improving performance with Claude Platform | Claude by Anthropic | [文章](articles/reducing-cost-and-improving-performance-with-claude-platform.md) / [原文](https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform) |
 | Claude articles | [文章](articles/rss.xml.md) / [原文](https://claude.com/resources/articles/rss.xml) |
 | Self-hosted environments for Claude Code | Claude by Anthropic | [文章](articles/run-claude-code-sessions-on-your-own-compute.md) / [原文](https://claude.com/resources/articles/run-claude-code-sessions-on-your-own-compute) |
+| Run Claude on premises via AWS AI Factories | [文章](articles/run-claude-on-premises-via-AWS-AI-factories.md) / [原文](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories) |
 | Running an AI-native engineering org | [文章](articles/running-an-ai-native-engineering-org.md) / [原文](https://claude.com/resources/articles/running-an-ai-native-engineering-org) |
 | Salesforce in Claude | Claude by Anthropic | [文章](articles/salesforce-in-claude.md) / [原文](https://claude.com/resources/articles/salesforce-in-claude) |
 | Seeing like an agent: how we design tools in Claude Code | [文章](articles/seeing-like-an-agent.md) / [原文](https://claude.com/resources/articles/seeing-like-an-agent) |
