@@ -1,7 +1,7 @@
 # Claude Blog Archive
 
-> 最後更新：2026-12-02 22:21 UTC
-> 共 221 篇文章，本次新增 3 篇
+> 最後更新：2026-12-04 01:42 UTC
+> 共 222 篇文章，本次新增 1 篇
 
 | 文章 | 連結 |
 |------|------|
@@ -206,6 +206,7 @@
 | Think through hard problems in voice mode | Claude by Anthropic | [文章](articles/think-through-hard-problems-in-voice-mode.md) / [原文](https://claude.com/resources/articles/think-through-hard-problems-in-voice-mode) |
 | Turning conversation into knowledge: how Slack builds human-agent teams | Claude by Anthropic | [文章](articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams.md) / [原文](https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams) |
 | Uber&#x27;s CISO on building an insider threat program for AI | [文章](articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai.md) / [原文](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai) |
+| Understanding the business value of Claude Code | [文章](articles/understanding-the-business-value-of-claude-code.md) / [原文](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code) |
 | Claude Cowork and chat come together for Enterprise | [文章](articles/unified-claude-enterprise.md) / [原文](https://claude.com/resources/articles/unified-claude-enterprise) |
 | Using Claude Code: session management and 1M context | [文章](articles/using-claude-code-session-management-and-1m-context.md) / [原文](https://claude.com/resources/articles/using-claude-code-session-management-and-1m-context) |
 | Using Claude Code: The unreasonable effectiveness of HTML | [文章](articles/using-claude-code-the-unreasonable-effectiveness-of-html.md) / [原文](https://claude.com/resources/articles/using-claude-code-the-unreasonable-effectiveness-of-html) |
