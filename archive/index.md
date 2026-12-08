@@ -1,7 +1,7 @@
 # Claude Blog Archive
 
-> 最後更新：2026-12-07 09:24 UTC
-> 共 222 篇文章，本次新增 0 篇
+> 最後更新：2026-12-08 11:37 UTC
+> 共 223 篇文章，本次新增 1 篇
 
 | 文章 | 連結 |
 |------|------|
@@ -123,6 +123,7 @@
 | How Anthropic&#x27;s cybersecurity team built a threat detection platform with Claude Code | [文章](articles/how-anthropic-uses-claude-cybersecurity.md) / [原文](https://claude.com/resources/articles/how-anthropic-uses-claude-cybersecurity) |
 | How one Anthropic seller rebuilt his team&#x27;s workflows with Claude Code | [文章](articles/how-anthropic-uses-claude-gtm-engineering.md) / [原文](https://claude.com/resources/articles/how-anthropic-uses-claude-gtm-engineering) |
 | How Anthropic&#x27;s business development team uses Claude to run inbound and outbound at scale | Claude by Anthropic | [文章](articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale.md) / [原文](https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale) |
+| How Anthropic&#x27;s engineers turn ideas into AI agents | [文章](articles/how-anthropics-engineers-turn-ideas-into-ai-agents.md) / [原文](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) |
 | How Anthropic&#x27;s finance team uses Claude to shape the narrative behind the numbers | [文章](articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers.md) / [原文](https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers) |
 | Using Claude Cowork in marketing operations to automate reporting and campaign building | Claude by Anthropic | [文章](articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds.md) / [原文](https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds) |
 | How Anthropic&#x27;s sales team rebuilt inbound with Claude Managed Agents | Claude by Anthropic | [文章](articles/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents.md) / [原文](https://claude.com/resources/articles/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents) |
