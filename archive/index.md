@@ -1,7 +1,7 @@
 # Claude Blog Archive
 
-> 最後更新：2026-12-08 11:37 UTC
-> 共 223 篇文章，本次新增 1 篇
+> 最後更新：2026-12-09 12:18 UTC
+> 共 226 篇文章，本次新增 3 篇
 
 | 文章 | 連結 |
 |------|------|
@@ -80,6 +80,7 @@
 | Claude projects now in beta on Team and Enterprise plans | [文章](articles/claude-projects-beta-on-team-and-enterprise.md) / [原文](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise) |
 | Claude Security now scans continuously and tracks fixes | [文章](articles/claude-security-now-scans-continuously-and-tracks-fixes.md) / [原文](https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes) |
 | Claude Security is now in public beta | [文章](articles/claude-security-public-beta.md) / [原文](https://claude.com/resources/articles/claude-security-public-beta) |
+| Claude Tag is now generally available in Slack | [文章](articles/claude-tag-generally-available-in-slack.md) / [原文](https://claude.com/resources/articles/claude-tag-generally-available-in-slack) |
 | The Claude Tag guide for startups | [文章](articles/claude-tag-guide-for-startups.md) / [原文](https://claude.com/resources/articles/claude-tag-guide-for-startups) |
 | Claude Tag now reads even more of the room | Claude by Anthropic | [文章](articles/claude-tag-now-reads-even-more-of-the-room.md) / [原文](https://claude.com/resources/articles/claude-tag-now-reads-even-more-of-the-room) |
 | Claude Tag now supports personal connectors in channels | Claude by Anthropic | [文章](articles/claude-tag-now-supports-personal-connectors-in-channels.md) / [原文](https://claude.com/resources/articles/claude-tag-now-supports-personal-connectors-in-channels) |
@@ -157,6 +158,7 @@
 | Introducing Personal Finance in Claude | [文章](articles/introducing-personal-finance-in-claude.md) / [原文](https://claude.com/resources/articles/introducing-personal-finance-in-claude) |
 | Introducing routines in Claude Code | [文章](articles/introducing-routines-in-claude-code.md) / [原文](https://claude.com/resources/articles/introducing-routines-in-claude-code) |
 | Introducing the Claude apps gateway for Amazon Bedrock and Google Cloud | Claude by Anthropic | [文章](articles/introducing-the-claude-apps-gateway.md) / [原文](https://claude.com/resources/articles/introducing-the-claude-apps-gateway) |
+| Bringing QuickBooks Financial Platform into Claude | [文章](articles/intuit-quickbooks-in-claude.md) / [原文](https://claude.com/resources/articles/intuit-quickbooks-in-claude) |
 | J.Crew’s Style Advisor: an AI stylist built with Claude | [文章](articles/j-crew-style-advisor-with-claude.md) / [原文](https://claude.com/resources/articles/j-crew-style-advisor-with-claude) |
 | JPMorganChase expands Claude Code to more employees | [文章](articles/jpmorganchase-expands-claude-code.md) / [原文](https://claude.com/resources/articles/jpmorganchase-expands-claude-code) |
 | KPMG&#x27;s Todd Lohr on AI when your data is also your clients&#x27; data | [文章](articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data.md) / [原文](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data) |
@@ -225,6 +227,7 @@
 | How Rakuten builds agents overnight with Claude Fable 5 | Claude by Anthropic | [文章](articles/working-at-the-frontier-rakuten.md) / [原文](https://claude.com/resources/articles/working-at-the-frontier-rakuten) |
 | Working at the frontier: How Base44 trusts Claude Fable 5 with their most challenging engineering work | Claude by Anthropic | [文章](articles/working-at-the-frontier-why-base44-trusts-claude-fable-5-with-their-most-challenging-engineering-work.md) / [原文](https://claude.com/resources/articles/working-at-the-frontier-why-base44-trusts-claude-fable-5-with-their-most-challenging-engineering-work) |
 | Working with Claude Fable 5 in Claude Cowork | Claude by Anthropic | [文章](articles/working-with-claude-fable-5-in-claude-cowork.md) / [原文](https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork) |
+| Workload Authorization Grant: an open standard for secure agent access | [文章](articles/workload-authorization-grant.md) / [原文](https://claude.com/resources/articles/workload-authorization-grant) |
 | Workload Identity Federation (WIF) is now generally available on the Claude Platform. | [文章](articles/workload-identity-federation.md) / [原文](https://claude.com/resources/articles/workload-identity-federation) |
 | Zero data retention with Enterprise Frontier Safeguards is now in beta | [文章](articles/zero-data-retention-with-enterprise-frontier-safeguards.md) / [原文](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards) |
 | Zero Trust for AI agents | [文章](articles/zero-trust-for-ai-agents.md) / [原文](https://claude.com/resources/articles/zero-trust-for-ai-agents) |
