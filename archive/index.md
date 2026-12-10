@@ -1,7 +1,7 @@
 # Claude Blog Archive
 
-> 最後更新：2026-12-09 12:18 UTC
-> 共 226 篇文章，本次新增 3 篇
+> 最後更新：2026-12-10 15:00 UTC
+> 共 229 篇文章，本次新增 3 篇
 
 | 文章 | 連結 |
 |------|------|
@@ -18,6 +18,7 @@
 | How Anthropic runs large-scale code migrations with Claude Code | Claude by Anthropic | [文章](articles/ai-code-migration.md) / [原文](https://claude.com/resources/articles/ai-code-migration) |
 | Anthropic’s approach to teaching and learning AI | Claude by Anthropic | [文章](articles/anthropics-approach-to-teaching-and-learning-ai.md) / [原文](https://claude.com/resources/articles/anthropics-approach-to-teaching-and-learning-ai) |
 | Claude Code now supports artifacts | [文章](articles/artifacts-in-claude-code.md) / [原文](https://claude.com/resources/articles/artifacts-in-claude-code) |
+| Keep agents working while they wait for tools | [文章](articles/async-tools.md) / [原文](https://claude.com/resources/articles/async-tools) |
 | Auto mode is now the default in Claude Code for Pro, Max, and Team plans | Claude by Anthropic | [文章](articles/auto-mode-default-in-claude-code.md) / [原文](https://claude.com/resources/articles/auto-mode-default-in-claude-code) |
 | Running auto mode in production | Claude by Anthropic | [文章](articles/auto-mode-in-production.md) / [原文](https://claude.com/resources/articles/auto-mode-in-production) |
 | Auto mode for Claude Code | [文章](articles/auto-mode.md) / [原文](https://claude.com/resources/articles/auto-mode) |
@@ -107,6 +108,7 @@
 | The enterprise guide to securing coding agents | [文章](articles/enterprise-guide-to-securing-coding-agents.md) / [原文](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents) |
 | Centrally manage authorization for MCP connectors  | [文章](articles/enterprise-managed-auth.md) / [原文](https://claude.com/resources/articles/enterprise-managed-auth) |
 | Expanding Claude for Nonprofits | [文章](articles/expanding-claude-for-nonprofits.md) / [原文](https://claude.com/resources/articles/expanding-claude-for-nonprofits) |
+| Find and build on artifacts your coworkers share | [文章](articles/explore-artifacts.md) / [原文](https://claude.com/resources/articles/explore-artifacts) |
 | Four role-based certifications for the people who put Claude to work for customers | Claude by Anthropic | [文章](articles/four-role-based-claude-certifications.md) / [原文](https://claude.com/resources/articles/four-role-based-claude-certifications) |
 | Getting started with loops | Claude by Anthropic | [文章](articles/getting-started-with-loops.md) / [原文](https://claude.com/resources/articles/getting-started-with-loops) |
 | New analytics and cost controls are available for Claude Enterprise | Claude by Anthropic | [文章](articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend.md) / [原文](https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend) |
@@ -170,6 +172,7 @@
 | Meet the winners of our Built with Opus 4.6 Claude Code hackathon  | [文章](articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon.md) / [原文](https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon) |
 | Meet the winners of our Claude Opus 4.8 Build Day hackathon | [文章](articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon.md) / [原文](https://claude.com/resources/articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon) |
 | Make long-running agents faster with message threads | [文章](articles/message-threads.md) / [原文](https://claude.com/resources/articles/message-threads) |
+| Claude Enterprise supports Microsoft Purview sensitivity labels (MIP) | [文章](articles/microsoft-purview-sensitivity-labels.md) / [原文](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels) |
 | Millennium and Anthropic are building a digital risk analyst with Claude  | Claude by Anthropic | [文章](articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude.md) / [原文](https://claude.com/resources/articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude) |
 | Working with Claude Sheets, Whiteboards, and Interactive Connectors | [文章](articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors.md) / [原文](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors) |
 | Multi-agent coordination patterns: Five approaches and when to use them | [文章](articles/multi-agent-coordination-patterns.md) / [原文](https://claude.com/resources/articles/multi-agent-coordination-patterns) |
