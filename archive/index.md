@@ -1,7 +1,7 @@
 # Claude Blog Archive
 
-> 最後更新：2026-12-10 15:00 UTC
-> 共 229 篇文章，本次新增 3 篇
+> 最後更新：2026-12-11 16:01 UTC
+> 共 230 篇文章，本次新增 1 篇
 
 | 文章 | 連結 |
 |------|------|
@@ -50,6 +50,7 @@
 | Claude Code on the web | [文章](articles/claude-code-on-the-web.md) / [原文](https://claude.com/resources/articles/claude-code-on-the-web) |
 | Claude Design now stays on brand for daily work | [文章](articles/claude-design-stays-on-brand-for-daily-work.md) / [原文](https://claude.com/resources/articles/claude-design-stays-on-brand-for-daily-work) |
 | Claude Duet Safety, Privacy, and Security | [文章](articles/claude-duet-safety-privacy-and-security.md) / [原文](https://claude.com/resources/articles/claude-duet-safety-privacy-and-security) |
+| Work has a new rhythm with Claude Duet | [文章](articles/claude-duet-waitlist-lifted.md) / [原文](https://claude.com/resources/articles/claude-duet-waitlist-lifted) |
 | Introducing Claude Duet | [文章](articles/claude-duet.md) / [原文](https://claude.com/resources/articles/claude-duet) |
 | Inference hooks: inline data loss prevention for Claude Enterprise | Claude by Anthropic | [文章](articles/claude-enterprise-inference-hooks.md) / [原文](https://claude.com/resources/articles/claude-enterprise-inference-hooks) |
 | More visibility and control over Claude Enterprise for security teams | [文章](articles/claude-enterprise-security-updates.md) / [原文](https://claude.com/resources/articles/claude-enterprise-security-updates) |
