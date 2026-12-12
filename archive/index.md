@@ -1,7 +1,7 @@
 # Claude Blog Archive
 
-> 最後更新：2026-12-11 16:01 UTC
-> 共 230 篇文章，本次新增 1 篇
+> 最後更新：2026-12-12 15:19 UTC
+> 共 231 篇文章，本次新增 1 篇
 
 | 文章 | 連結 |
 |------|------|
@@ -114,6 +114,7 @@
 | Getting started with loops | Claude by Anthropic | [文章](articles/getting-started-with-loops.md) / [原文](https://claude.com/resources/articles/getting-started-with-loops) |
 | New analytics and cost controls are available for Claude Enterprise | Claude by Anthropic | [文章](articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend.md) / [原文](https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend) |
 | Giving companies more control over their AI agents, with NVIDIA | Claude by Anthropic | [文章](articles/giving-companies-more-control-over-their-ai-agents-with-nvidia.md) / [原文](https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia) |
+| Giving defenders the advantage in the AI transition | [文章](articles/giving-defenders-the-advantage-in-the-ai-transition.md) / [原文](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition) |
 | Harnessing Claude&#x27;s Intelligence | 3 Key Patterns for Building Apps | [文章](articles/harnessing-claudes-intelligence.md) / [原文](https://claude.com/resources/articles/harnessing-claudes-intelligence) |
 | HCLTech becomes a Global Premier Partner for Claude | [文章](articles/hcltech-joins-claude-partner-network.md) / [原文](https://claude.com/resources/articles/hcltech-joins-claude-partner-network) |
 | How a non-technical project manager built and shipped a stress management app with Claude Code in six weeks | [文章](articles/how-a-non-technical-project-manager-built-and-shipped-a-stress-management-app-with-claude-code-in-six-weeks.md) / [原文](https://claude.com/resources/articles/how-a-non-technical-project-manager-built-and-shipped-a-stress-management-app-with-claude-code-in-six-weeks) |
