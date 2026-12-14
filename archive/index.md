@@ -1,7 +1,7 @@
 # Claude Blog Archive
 
-> 最後更新：2026-12-13 14:05 UTC
-> 共 231 篇文章，本次新增 0 篇
+> 最後更新：2026-12-14 15:13 UTC
+> 共 232 篇文章，本次新增 1 篇
 
 | 文章 | 連結 |
 |------|------|
@@ -106,6 +106,7 @@
 | Deploying Claude across financial services | [文章](articles/deploying-claude-across-financial-services.md) / [原文](https://claude.com/resources/articles/deploying-claude-across-financial-services) |
 | Deploying Claude across the legal industry | [文章](articles/deploying-claude-across-the-legal-industry.md) / [原文](https://claude.com/resources/articles/deploying-claude-across-the-legal-industry) |
 | Put Claude to work on your computer  | [文章](articles/dispatch-and-computer-use.md) / [原文](https://claude.com/resources/articles/dispatch-and-computer-use) |
+| Don&#x27;t let infrastructure slow down your agent build | [文章](articles/dont-let-infrastructure-slow-down-your-agent-build.md) / [原文](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build) |
 | The enterprise guide to securing coding agents | [文章](articles/enterprise-guide-to-securing-coding-agents.md) / [原文](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents) |
 | Centrally manage authorization for MCP connectors  | [文章](articles/enterprise-managed-auth.md) / [原文](https://claude.com/resources/articles/enterprise-managed-auth) |
 | Expanding Claude for Nonprofits | [文章](articles/expanding-claude-for-nonprofits.md) / [原文](https://claude.com/resources/articles/expanding-claude-for-nonprofits) |
