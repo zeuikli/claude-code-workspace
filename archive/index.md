@@ -1,7 +1,7 @@
 # Claude Blog Archive
 
-> 最後更新：2026-12-14 15:13 UTC
-> 共 232 篇文章，本次新增 1 篇
+> 最後更新：2026-12-15 19:58 UTC
+> 共 236 篇文章，本次新增 4 篇
 
 | 文章 | 連結 |
 |------|------|
@@ -22,6 +22,7 @@
 | Auto mode is now the default in Claude Code for Pro, Max, and Team plans | Claude by Anthropic | [文章](articles/auto-mode-default-in-claude-code.md) / [原文](https://claude.com/resources/articles/auto-mode-default-in-claude-code) |
 | Running auto mode in production | Claude by Anthropic | [文章](articles/auto-mode-in-production.md) / [原文](https://claude.com/resources/articles/auto-mode-in-production) |
 | Auto mode for Claude Code | [文章](articles/auto-mode.md) / [原文](https://claude.com/resources/articles/auto-mode) |
+| Introducing a model router for Claude Enterprise | [文章](articles/auto-model-router.md) / [原文](https://claude.com/resources/articles/auto-model-router) |
 | Bain &amp; Company joins the Claude Partner Network as a Global Premier partner | Claude by Anthropic | [文章](articles/bain-company-joins-the-claude-partner-network-as-a-global-premier-partner.md) / [原文](https://claude.com/resources/articles/bain-company-joins-the-claude-partner-network-as-a-global-premier-partner) |
 | Best practices for computer and browser use with Claude | [文章](articles/best-practices-for-computer-and-browser-use-with-claude.md) / [原文](https://claude.com/resources/articles/best-practices-for-computer-and-browser-use-with-claude) |
 | Best practices for getting started with Claude Cowork | [文章](articles/best-practices-for-getting-started-with-claude-cowork.md) / [原文](https://claude.com/resources/articles/best-practices-for-getting-started-with-claude-cowork) |
@@ -80,6 +81,7 @@
 | Audit Claude Platform activity with the Compliance API | [文章](articles/claude-platform-compliance-api.md) / [原文](https://claude.com/resources/articles/claude-platform-compliance-api) |
 | Introducing the Claude Platform on AWS | [文章](articles/claude-platform-on-aws.md) / [原文](https://claude.com/resources/articles/claude-platform-on-aws) |
 | Claude projects now in beta on Team and Enterprise plans | [文章](articles/claude-projects-beta-on-team-and-enterprise.md) / [原文](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise) |
+| Making Claude Science easier to use and share | [文章](articles/claude-science-easier-to-use-and-share.md) / [原文](https://claude.com/resources/articles/claude-science-easier-to-use-and-share) |
 | Claude Security now scans continuously and tracks fixes | [文章](articles/claude-security-now-scans-continuously-and-tracks-fixes.md) / [原文](https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes) |
 | Claude Security is now in public beta | [文章](articles/claude-security-public-beta.md) / [原文](https://claude.com/resources/articles/claude-security-public-beta) |
 | Claude Tag is now generally available in Slack | [文章](articles/claude-tag-generally-available-in-slack.md) / [原文](https://claude.com/resources/articles/claude-tag-generally-available-in-slack) |
@@ -161,6 +163,7 @@
 | Introducing Claude Ship | [文章](articles/introducing-claude-ship.md) / [原文](https://claude.com/resources/articles/introducing-claude-ship) |
 | Introducing dynamic workflows | [文章](articles/introducing-dynamic-workflows-in-claude-code.md) / [原文](https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code) |
 | Introducing Personal Finance in Claude | [文章](articles/introducing-personal-finance-in-claude.md) / [原文](https://claude.com/resources/articles/introducing-personal-finance-in-claude) |
+| Introducing the reseller program for the Claude Partner Network | [文章](articles/introducing-reseller-program.md) / [原文](https://claude.com/resources/articles/introducing-reseller-program) |
 | Introducing routines in Claude Code | [文章](articles/introducing-routines-in-claude-code.md) / [原文](https://claude.com/resources/articles/introducing-routines-in-claude-code) |
 | Introducing the Claude apps gateway for Amazon Bedrock and Google Cloud | Claude by Anthropic | [文章](articles/introducing-the-claude-apps-gateway.md) / [原文](https://claude.com/resources/articles/introducing-the-claude-apps-gateway) |
 | Bringing QuickBooks Financial Platform into Claude | [文章](articles/intuit-quickbooks-in-claude.md) / [原文](https://claude.com/resources/articles/intuit-quickbooks-in-claude) |
@@ -170,6 +173,7 @@
 | Lessons from building Claude Code: How we use skills | [文章](articles/lessons-from-building-claude-code-how-we-use-skills.md) / [原文](https://claude.com/resources/articles/lessons-from-building-claude-code-how-we-use-skills) |
 | Lessons from building Claude Code: Prompt caching is everything | [文章](articles/lessons-from-building-claude-code-prompt-caching-is-everything.md) / [原文](https://claude.com/resources/articles/lessons-from-building-claude-code-prompt-caching-is-everything) |
 | Linked billing on the Claude Platform | [文章](articles/linked-billing-on-claude-platform.md) / [原文](https://claude.com/resources/articles/linked-billing-on-claude-platform) |
+| Make your own phone widgets with Claude | [文章](articles/make-widgets.md) / [原文](https://claude.com/resources/articles/make-widgets) |
 | Maximizing the value of your Claude Code sessions | Claude by Anthropic | [文章](articles/maximizing-the-value-of-your-claude-code-sessions.md) / [原文](https://claude.com/resources/articles/maximizing-the-value-of-your-claude-code-sessions) |
 | Meet the winners of the Built with Opus 4.7 Claude Code hackathon | [文章](articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon.md) / [原文](https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon) |
 | Meet the winners of our Built with Opus 4.6 Claude Code hackathon  | [文章](articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon.md) / [原文](https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon) |
