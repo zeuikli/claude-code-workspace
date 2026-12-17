@@ -1,7 +1,7 @@
 # Claude Blog Archive
 
-> 最後更新：2026-12-16 12:02 UTC
-> 共 236 篇文章，本次新增 0 篇
+> 最後更新：2026-12-17 06:51 UTC
+> 共 239 篇文章，本次新增 3 篇
 
 | 文章 | 連結 |
 |------|------|
@@ -61,6 +61,7 @@
 | Claude support for Apple&#x27;s Foundation Models framework | [文章](articles/claude-for-foundation-models.md) / [原文](https://claude.com/resources/articles/claude-for-foundation-models) |
 | Claude for Government is now generally available | Claude by Anthropic | [文章](articles/claude-for-government-is-now-generally-available.md) / [原文](https://claude.com/resources/articles/claude-for-government-is-now-generally-available) |
 | Claude for Manufacturing: AI plugin for plant teams | [文章](articles/claude-for-manufacturing.md) / [原文](https://claude.com/resources/articles/claude-for-manufacturing) |
+| Advancing Claude for Microsoft 365 | [文章](articles/claude-for-microsoft-365-enterprise.md) / [原文](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise) |
 | Claude for Small Business launches new workflows, integrations, and training programs | Claude by Anthropic | [文章](articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs.md) / [原文](https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs) |
 | Claude for Teachers, now available for U.S. K-12 schools and districts | Claude by Anthropic | [文章](articles/claude-for-teachers-now-available-for-schools-and-districts.md) / [原文](https://claude.com/resources/articles/claude-for-teachers-now-available-for-schools-and-districts) |
 | Claude for the legal industry | [文章](articles/claude-for-the-legal-industry.md) / [原文](https://claude.com/resources/articles/claude-for-the-legal-industry) |
@@ -97,6 +98,7 @@
 | Compliance API coverage extends to Claude Cowork and Claude Code | Claude by Anthropic | [文章](articles/compliance-api-cowork-and-claude-code.md) / [原文](https://claude.com/resources/articles/compliance-api-cowork-and-claude-code) |
 | Claude now works with more security and compliance tools | [文章](articles/compliance-api-security-partners.md) / [原文](https://claude.com/resources/articles/compliance-api-security-partners) |
 | Build production agents with computer use, the Skills API, and the Files API | Claude by Anthropic | [文章](articles/computer-use-skills-api-files-api.md) / [原文](https://claude.com/resources/articles/computer-use-skills-api-files-api) |
+| Let users sign up and connect to your plugin with their Claude account | [文章](articles/connect-plugins-with-claude-account.md) / [原文](https://claude.com/resources/articles/connect-plugins-with-claude-account) |
 | New connectors in Claude for everyday life | [文章](articles/connectors-for-everyday-life.md) / [原文](https://claude.com/resources/articles/connectors-for-everyday-life) |
 | Claude Cowork gets a built-in browser: nothing to install | Claude by Anthropic | [文章](articles/cowork-built-in-browser.md) / [原文](https://claude.com/resources/articles/cowork-built-in-browser) |
 | Claude Cowork comes to the Chrome side panel | Claude by Anthropic | [文章](articles/cowork-chrome-side-panel.md) / [原文](https://claude.com/resources/articles/cowork-chrome-side-panel) |
@@ -151,6 +153,7 @@
 | How our partners are putting Opus to work for cybersecurity | [文章](articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity.md) / [原文](https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity) |
 | How Outtake built a cyber investigator on Claude | Claude by Anthropic | [文章](articles/how-outtake-built-a-cyber-investigator-on-claude.md) / [原文](https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude) |
 | How people are using Claude Cowork | Claude by Anthropic | [文章](articles/how-people-are-using-claude-cowork.md) / [原文](https://claude.com/resources/articles/how-people-are-using-claude-cowork) |
+| How the Claude Code team uses Artifacts | [文章](articles/how-the-claude-code-team-uses-artifacts.md) / [原文](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts) |
 | How the product designer who built Claude Design uses it | Claude by Anthropic | [文章](articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them.md) / [原文](https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them) |
 | Manage costs and demonstrate ROI for Claude Code on Google Cloud | [文章](articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud.md) / [原文](https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud) |
 | How to prepare for AI-driven code modernization projects  | Claude by Anthropic | [文章](articles/how-to-prepare-for-ai-driven-code-modernization-projects.md) / [原文](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects) |
