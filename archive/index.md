@@ -1,7 +1,7 @@
 # Claude Blog Archive
 
-> 最後更新：2026-12-17 06:51 UTC
-> 共 239 篇文章，本次新增 3 篇
+> 最後更新：2026-12-18 06:11 UTC
+> 共 244 篇文章，本次新增 5 篇
 
 | 文章 | 連結 |
 |------|------|
@@ -153,6 +153,8 @@
 | How our partners are putting Opus to work for cybersecurity | [文章](articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity.md) / [原文](https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity) |
 | How Outtake built a cyber investigator on Claude | Claude by Anthropic | [文章](articles/how-outtake-built-a-cyber-investigator-on-claude.md) / [原文](https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude) |
 | How people are using Claude Cowork | Claude by Anthropic | [文章](articles/how-people-are-using-claude-cowork.md) / [原文](https://claude.com/resources/articles/how-people-are-using-claude-cowork) |
+| How T-Mobile uses Claude to reimagine the customer experience | [文章](articles/how-t-mobile-uses-claude.md) / [原文](https://claude.com/resources/articles/how-t-mobile-uses-claude) |
+| How six teams evaluate new models | [文章](articles/how-teams-evaluate-new-models.md) / [原文](https://claude.com/resources/articles/how-teams-evaluate-new-models) |
 | How the Claude Code team uses Artifacts | [文章](articles/how-the-claude-code-team-uses-artifacts.md) / [原文](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts) |
 | How the product designer who built Claude Design uses it | Claude by Anthropic | [文章](articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them.md) / [原文](https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them) |
 | Manage costs and demonstrate ROI for Claude Code on Google Cloud | [文章](articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud.md) / [原文](https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud) |
@@ -191,6 +193,7 @@
 | New in Claude Managed Agents: dreaming, outcomes, and multiagent orchestration | [文章](articles/new-in-claude-managed-agents.md) / [原文](https://claude.com/resources/articles/new-in-claude-managed-agents) |
 | New ways to build with Claude on AWS | [文章](articles/new-ways-to-build-with-claude-on-aws.md) / [原文](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws) |
 | Connector Observability and In-App Directory Submission | [文章](articles/observability-for-developers-building-connectors.md) / [原文](https://claude.com/resources/articles/observability-for-developers-building-connectors) |
+| Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers | [文章](articles/offer-zero-data-retention-with-enterprise-frontier-safeguards.md) / [原文](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards) |
 | Onboarding Claude Code like a new developer: Lessons from 17 years of development | [文章](articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development.md) / [原文](https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development) |
 | Preparing your security program for AI-accelerated offense | [文章](articles/preparing-your-security-program-for-ai-accelerated-offense.md) / [原文](https://claude.com/resources/articles/preparing-your-security-program-for-ai-accelerated-offense) |
 | Product development in the agentic era | [文章](articles/product-development-in-the-agentic-era.md) / [原文](https://claude.com/resources/articles/product-development-in-the-agentic-era) |
@@ -211,6 +214,7 @@
 | Steering Claude Code: skills, hooks, subagents and more | [文章](articles/steering-claude-code-skills-hooks-rules-subagents-and-more.md) / [原文](https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more) |
 | How and when to use subagents in Claude Code | [文章](articles/subagents-in-claude-code.md) / [原文](https://claude.com/resources/articles/subagents-in-claude-code) |
 | T. Rowe Price brings more of Claude to its investment process | Claude by Anthropic | [文章](articles/t-rowe-price-brings-more-of-claude-to-its-investment-process.md) / [原文](https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process) |
+| Talk instead of type with Claude in more apps and languages | [文章](articles/talk-instead-of-type.md) / [原文](https://claude.com/resources/articles/talk-instead-of-type) |
 | The advisor strategy: Give Sonnet an intelligence boost with Opus | [文章](articles/the-advisor-strategy.md) / [原文](https://claude.com/resources/articles/the-advisor-strategy) |
 | The AI-Native SDLC playbook | Claude by Anthropic | [文章](articles/the-ai-native-sdlc-playbook.md) / [原文](https://claude.com/resources/articles/the-ai-native-sdlc-playbook) |
 | A guide to the anatomy of effective commerce agents | Claude by Anthropic | [文章](articles/the-anatomy-of-effective-commerce-agents.md) / [原文](https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents) |
@@ -219,6 +223,7 @@
 | The founder&#x27;s playbook: Building an AI-native startup | [文章](articles/the-founders-playbook.md) / [原文](https://claude.com/resources/articles/the-founders-playbook) |
 | Claude Desktop on AWS, Google Cloud, and Microsoft Foundry | [文章](articles/the-full-claude-desktop-experience-on-aws-google-cloud-and-microsoft-foundry.md) / [原文](https://claude.com/resources/articles/the-full-claude-desktop-experience-on-aws-google-cloud-and-microsoft-foundry) |
 | The new rules of context engineering for Claude 5 generation models  | Claude by Anthropic | [文章](articles/the-new-rules-of-context-engineering-for-claude-5-generation-models.md) / [原文](https://claude.com/resources/articles/the-new-rules-of-context-engineering-for-claude-5-generation-models) |
+| The path to an AI-native SDLC: where and how to start | [文章](articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start.md) / [原文](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) |
 | Think through hard problems in voice mode | Claude by Anthropic | [文章](articles/think-through-hard-problems-in-voice-mode.md) / [原文](https://claude.com/resources/articles/think-through-hard-problems-in-voice-mode) |
 | Turning conversation into knowledge: how Slack builds human-agent teams | Claude by Anthropic | [文章](articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams.md) / [原文](https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams) |
 | Uber&#x27;s CISO on building an insider threat program for AI | [文章](articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai.md) / [原文](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai) |
