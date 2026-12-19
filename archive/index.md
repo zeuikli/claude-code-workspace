@@ -1,7 +1,7 @@
 # Claude Blog Archive
 
-> 最後更新：2026-12-18 06:11 UTC
-> 共 244 篇文章，本次新增 5 篇
+> 最後更新：2026-12-19 05:54 UTC
+> 共 247 篇文章，本次新增 3 篇
 
 | 文章 | 連結 |
 |------|------|
@@ -187,6 +187,7 @@
 | Claude Enterprise supports Microsoft Purview sensitivity labels (MIP) | [文章](articles/microsoft-purview-sensitivity-labels.md) / [原文](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels) |
 | Millennium and Anthropic are building a digital risk analyst with Claude  | Claude by Anthropic | [文章](articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude.md) / [原文](https://claude.com/resources/articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude) |
 | Working with Claude Sheets, Whiteboards, and Interactive Connectors | [文章](articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors.md) / [原文](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors) |
+| Morgan Stanley works with Claude | [文章](articles/morgan-stanley-works-with-claude.md) / [原文](https://claude.com/resources/articles/morgan-stanley-works-with-claude) |
 | Multi-agent coordination patterns: Five approaches and when to use them | [文章](articles/multi-agent-coordination-patterns.md) / [原文](https://claude.com/resources/articles/multi-agent-coordination-patterns) |
 | New agents and products on Claude Marketplace | [文章](articles/new-agents-and-products-claude-marketplace.md) / [原文](https://claude.com/resources/articles/new-agents-and-products-claude-marketplace) |
 | Deploying Claude across the enterprise with Claude Cowork | [文章](articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork.md) / [原文](https://claude.com/resources/articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork) |
@@ -205,9 +206,11 @@
 | Run Claude on premises via AWS AI Factories | [文章](articles/run-claude-on-premises-via-AWS-AI-factories.md) / [原文](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories) |
 | Running an AI-native engineering org | [文章](articles/running-an-ai-native-engineering-org.md) / [原文](https://claude.com/resources/articles/running-an-ai-native-engineering-org) |
 | Salesforce in Claude | Claude by Anthropic | [文章](articles/salesforce-in-claude.md) / [原文](https://claude.com/resources/articles/salesforce-in-claude) |
+| Salesforce’s Meir Amiel on why safeguards belong in architecture | [文章](articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture.md) / [原文](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture) |
 | Seeing like an agent: how we design tools in Claude Code | [文章](articles/seeing-like-an-agent.md) / [原文](https://claude.com/resources/articles/seeing-like-an-agent) |
 | Operate Claude Managed Agents inside your security perimeter | [文章](articles/self-hosted-claude-managed-agents.md) / [原文](https://claude.com/resources/articles/self-hosted-claude-managed-agents) |
 | Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions | Claude by Anthropic | [文章](articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions.md) / [原文](https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions) |
+| Seven security projects for defenders to start now | [文章](articles/seven-security-projects-defenders-start-now.md) / [原文](https://claude.com/resources/articles/seven-security-projects-defenders-start-now) |
 | Claude Whiteboards, Claude Sheets, and Claude Data | [文章](articles/sheets-whiteboards-data.md) / [原文](https://claude.com/resources/articles/sheets-whiteboards-data) |
 | MCP servers can now ship skills, run tasks, and more with Claude | [文章](articles/skills-over-mcp-tasks-and-more.md) / [原文](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) |
 | Smart reports, surveys, and pooled group budgets for Claude Enterprise | [文章](articles/smart-reports-surveys-pooled-budgets.md) / [原文](https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets) |
