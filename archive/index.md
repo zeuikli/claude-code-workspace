@@ -1,7 +1,7 @@
 # Claude Blog Archive
 
-> 最後更新：2026-12-21 06:50 UTC
-> 共 247 篇文章，本次新增 0 篇
+> 最後更新：2026-12-22 07:16 UTC
+> 共 248 篇文章，本次新增 1 篇
 
 | 文章 | 連結 |
 |------|------|
@@ -42,6 +42,7 @@
 | The evolution of agentic surfaces: building with Claude Managed Agents | [文章](articles/building-with-claude-managed-agents.md) / [原文](https://claude.com/resources/articles/building-with-claude-managed-agents) |
 | How Carta Healthcare built clinical AI with Claude | [文章](articles/carta-healthcare-clinical-abstractor.md) / [原文](https://claude.com/resources/articles/carta-healthcare-clinical-abstractor) |
 | CISO&#x27;s guide to agentic AI | Claude by Anthropic | [文章](articles/ciso-guide-to-agentic-ai.md) / [原文](https://claude.com/resources/articles/ciso-guide-to-agentic-ai) |
+| Turn ideas into physical objects with Claude 3D Builds | [文章](articles/claude-3d-builds.md) / [原文](https://claude.com/resources/articles/claude-3d-builds) |
 | Claude and Slack | [文章](articles/claude-and-slack.md) / [原文](https://claude.com/resources/articles/claude-and-slack) |
 | Claude API skill now in CodeRabbit, JetBrains, Resolve AI, and Warp | [文章](articles/claude-api-skill.md) / [原文](https://claude.com/resources/articles/claude-api-skill) |
 | Claude builds interactive visuals right in your conversation | [文章](articles/claude-builds-visuals.md) / [原文](https://claude.com/resources/articles/claude-builds-visuals) |
